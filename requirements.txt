@@ -1,0 +1,9 @@
+# CPU-only PyTorch wheels. Install torch from this index so the download
+# stays small and does not pull in CUDA libraries.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+numpy>=2.0
+scikit-learn>=1.5
+torch>=2.0
+joblib>=1.3
+pytest>=8.0
